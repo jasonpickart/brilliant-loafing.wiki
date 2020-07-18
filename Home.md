@@ -7,6 +7,4 @@ To view the infographic, click the hyperlink below:
 
 To add to the infographic, head directly to the file here:
 
-[https://app.diagrams.net/#Hjasonpickart%2Fbrilliant-loafing%2Fmaster%2FIntelligence" target="_blank"](https://app.diagrams.net/#Hjasonpickart%2Fbrilliant-loafing%2Fmaster%2FIntelligence)
-
-[https://app.diagrams.net/#Hjasonpickart%2Fbrilliant-loafing%2Fmaster%2FIntelligence](https://app.diagrams.net/#Hjasonpickart%2Fbrilliant-loafing%2Fmaster%2FIntelligence "target="_blank")
+[https://app.diagrams.net/#Hjasonpickart%2Fbrilliant-loafing%2Fmaster%2FIntelligence](https://app.diagrams.net/#Hjasonpickart%2Fbrilliant-loafing%2Fmaster%2FIntelligence)

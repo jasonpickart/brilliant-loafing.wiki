@@ -6,10 +6,7 @@ To view the infographic, click the hyperlink below:
 
 
 
-Want to add to the infographic? Scroll down to learn how! 
-
-
-Head directly to the file here:
+Want to add to the infographic? Head directly to the file here:
 
 [https://app.diagrams.net/#Hjasonpickart%2Fbrilliant-loafing%2Fmaster%2FIntelligence](https://app.diagrams.net/#Hjasonpickart%2Fbrilliant-loafing%2Fmaster%2FIntelligence)
 
